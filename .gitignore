@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Data folders
+data/
+*.sqlite
+
+# FAISS index
+*.faiss
+*.pkl
+
+# Env file
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+photo.jpg
